@@ -1,0 +1,13 @@
+---
+title: "Week 11"
+date: 04-14-26
+description: This week looks at Word Embeddings.
+editor: source
+---
+
+
+## Resources
+
+| Lecture | Slides                   |
+|---------|--------------------------|
+| 1       | [Slides](../lectures/11a) | 

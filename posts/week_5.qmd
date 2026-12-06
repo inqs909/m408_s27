@@ -1,0 +1,14 @@
+---
+title: "Week 5"
+date: 02-23-26
+description: This week looks at building Neural Network Classifiers.
+editor: source
+---
+
+
+## Resources
+
+| Lecture | Slides                   | Videos  |
+|---------|--------------------------|---------|
+| 1       | [Slides](../lectures/5a) | [Video](https://youtu.be/De767BHD2lg)      |
+| 2       | | NA      |

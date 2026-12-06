@@ -1,0 +1,32 @@
+---
+title: "Week 3"
+date: 02-10-26
+description: This week looks at building basic neural networks.
+editor: source
+---
+
+
+## Learning Outcomes
+
+### First Lecture
+
+- Welcome to the course!
+
+### First/Second Lecture
+
+-   Installing R and RStudio
+
+-   Scripts
+
+-   R Calculator
+
+-   R Objects
+
+-   R Packages
+
+## Resources
+
+| Lecture | Slides                   | Videos  |
+|---------|--------------------------|---------|
+| 1       | [Slides](../lectures/3a) | [Video](https://youtu.be/yVt75bMkvHg)      |
+| 2       | [Slides](../lectures/3b) | NA      |

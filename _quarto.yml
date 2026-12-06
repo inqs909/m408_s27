@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+  render: 
+    - "*.qmd"
+    - "!files/"
+
+  resources:
+    - "*.json"
+    - "files"
+    - "_extensions"
+
+execute:
+  freeze: auto
+
+
+website:
+  repo-url: https://github.com/inqs909/m408_s27
+  title: "MATH 408"
+  site-url: www.inqs.info/m408_s27
+  favicon: img/logo.png
+  navbar:
+    logo: img/logo.png
+    right:
+      - books.qmd
+      - exc.qmd
+
+format:
+  html:
+    theme:
+      light: theme.scss
+    toc: true
+
+
+
